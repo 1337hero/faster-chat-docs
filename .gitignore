@@ -1,0 +1,36 @@
+# dependencies
+node_modules
+
+# production
+dist
+dist-ssr
+*.local
+
+# astro
+.astro
+
+# do not commit any .env files to git
+.env
+.env.*
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# cache
+.eslintcache
+
+# Editor directories and files
+._*
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+.Spotlight-V100
+.Trashes
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
